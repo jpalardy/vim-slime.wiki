@@ -13,4 +13,4 @@ nmap <silent> <c-c><c-k> :exec 'let g:slime_default_config.target_pane = "{up-of
 nmap <silent> <c-c><c-l> :exec 'let g:slime_default_config.target_pane = "{right-of}"'<cr><Plug>SlimeParagraphSend
 ```
 
-This relies on [tmux's special tokens](http://man.openbsd.org/OpenBSD-current/man1/tmux.1#_up-of_) to target panes relative to the current one. Another side-effect of these mappings is that since they update the configuration for the default target pane anytime they're triggered, the original `<c-c><c-c>` mapping will "remember" that and will become a shortcut for targeting the last target pane. 
+This relies on [tmux's special tokens](http://man.openbsd.org/OpenBSD-current/man1/tmux.1#_up-of_) to target panes relative to the current one. Another side-effect of these mappings is that since they update the configuration for the default target pane anytime they're triggered, the original `<c-c><c-c>` mapping will "remember" that and will become a shortcut for simply targeting the pane that was last targeted. 
