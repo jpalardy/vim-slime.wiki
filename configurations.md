@@ -1,7 +1,6 @@
 ## Neovim configuration
 
-Load the plugin using [lazy.nvim]() package manager.
-We disable the default mappings:
+Load the plugin using [lazy.nvim](https://github.com/folke/lazy.nvim) package manager. We disable the default mappings:
 
 ```lua
 {
@@ -13,9 +12,10 @@ We disable the default mappings:
 },
 ```
 
-We'll define our custom mappings per file type.
+We will define our custom mappings per file type.
 
-For example, we can define the following mappings for `.R` files.
+For example, we can define the following mappings for the `r` file type.
+
 Put the following in `$HOME/.config/nvim/after/ftplugin/r.lua`:
 ```
 vim.g.slime_cell_delimiter = "# %%"
