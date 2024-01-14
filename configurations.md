@@ -1,3 +1,36 @@
+## Neovim configuration
+
+Load the plugin using [lazy.nvim]() package manager.
+We disable the default mappings:
+
+```lua
+{
+    "jpalardy/vim-slime",
+    lazy = false,
+    init = function()
+        vim.g.slime_no_mappings = 1
+    end
+},
+```
+
+We'll define our custom mappings per file type.
+
+For example, we can define the following mappings for `.R` files.
+Put the following in `$HOME/.config/nvim/after/ftplugin/r.lua`:
+```
+vim.g.slime_cell_delimiter = "# %%"
+vim.api.nvim_set_keymap("n", "<Leader>a", ':execute "normal \\<Plug>SlimeLineSend"<CR>j', {noremap = true})
+vim.api.nvim_set_keymap("v", "<Leader>s", "<Plug>SlimeRegionSend", {noremap = true})
+vim.api.nvim_set_keymap(
+    "n",
+    "<Leader>s",
+    ':execute "normal \\<Plug>SlimeSendCell"<CR>/' .. vim.g.slime_cell_delimiter .. "<CR>:nohlsearch<CR>",
+    {noremap = true}
+)
+```
+
+This defines `# %%` as out cell separator, `<Leader>a` in normal mode to send a single line and move the cursor down to the next line, `<Leader>s` in visual mode to send the  highlighted region, `<Leader>s` in normal model to send the cell we are within and move the cursor to the next cell.
+
 ## Directional Sending with TMUX
 
 Sometimes the tmux pane you're targeting is in a specific direction with respect to your Vim session. The following mappings can help:
