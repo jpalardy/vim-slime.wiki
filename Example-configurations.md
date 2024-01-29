@@ -1,8 +1,8 @@
-## Usage with ipython
+## Usage with IPython
 
-If you are sending code to `ipython`, you may want to set [`InteractiveShell.autoindent`](https://ipython.readthedocs.io/en/stable/config/options/terminal.html#configtrait-InteractiveShell.autoindent) ipython option to `False`, in order to prevent ipython from inserting indents on top of the ones already present in your python file (thus duplicating indentation levels and generating `IndentationError: unexpected indent` errors).
+If you are sending code to [IPython](https://github.com/ipython/ipython), you may want to set [`InteractiveShell.autoindent`](https://ipython.readthedocs.io/en/stable/config/options/terminal.html#configtrait-InteractiveShell.autoindent) IPython option to `False`, in order to prevent IPython from inserting indents on top of the ones already present in your python file (thus duplicating indentation levels and generating `IndentationError: unexpected indent` errors).
 
-To remove newlines inserted by ipython between commands, set the [`InteractiveShell.separate_in`](https://ipython.readthedocs.io/en/stable/config/options/terminal.html#configtrait-InteractiveShell.separate_in) option to `''`.
+To remove newlines inserted by IPython between commands, set the [`InteractiveShell.separate_in`](https://ipython.readthedocs.io/en/stable/config/options/terminal.html#configtrait-InteractiveShell.separate_in) option to `''`.
 
 ## Neovim configuration
 
