@@ -1,6 +1,6 @@
 ## Usage with ipython
 
-If you are sending code to `ipython`, you may want to set [`InteractiveShell.autoindent`](https://ipython.readthedocs.io/en/stable/config/options/terminal.html#configtrait-InteractiveShell.autoindent) ipython option to `False`, in order to prevent ipython from inserting tabs on top of the ones already present in your python file.
+If you are sending code to `ipython`, you may want to set [`InteractiveShell.autoindent`](https://ipython.readthedocs.io/en/stable/config/options/terminal.html#configtrait-InteractiveShell.autoindent) ipython option to `False`, in order to prevent ipython from inserting indents on top of the ones already present in your python file (thus duplicating indentation levels and generating `IndentationError: unexpected indent` errors).
 
 To remove newlines inserted by ipython between commands, set the [`InteractiveShell.separate_in`](https://ipython.readthedocs.io/en/stable/config/options/terminal.html#configtrait-InteractiveShell.separate_in) option to `''`.
 
