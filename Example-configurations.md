@@ -1,3 +1,9 @@
+## Usage with ipython
+
+If you are sending code to `ipython`, you may want to set [`InteractiveShell.autoindent`](https://ipython.readthedocs.io/en/stable/config/options/terminal.html#configtrait-InteractiveShell.autoindent) ipython option to `False`, in order to prevent ipython from inserting tabs on top of the ones already present in your python file.
+
+To remove newlines inserted by ipython between commands, set the [`InteractiveShell.separate_in`](https://ipython.readthedocs.io/en/stable/config/options/terminal.html#configtrait-InteractiveShell.separate_in) option to `''`.
+
 ## Neovim configuration
 
 Load the plugin using [lazy.nvim](https://github.com/folke/lazy.nvim) package manager. We disable the default mappings:
