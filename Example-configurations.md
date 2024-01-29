@@ -1,6 +1,11 @@
 ## Usage with radian
 
-If you send code to [radian](https://github.com/randy3k/radian), please put `options(radian.auto_match = FALSE)` in `$HOME/.config/radian/profile`, in order to stop radian from auto-closing parentheses that will be closed on following lines (thus generating an error).
+If you send code to [radian](https://github.com/randy3k/radian), please put 
+```
+options(radian.auto_match = FALSE)
+```
+
+in `$HOME/.config/radian/profile`, in order to stop radian from auto-closing parentheses that will be closed on following lines (thus generating an error).
 
 ## Usage with IPython
 
